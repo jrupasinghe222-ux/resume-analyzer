@@ -7,11 +7,12 @@ The application provides a match score, identifies matched skills, and highlight
 ## Live Demo
 
 **Streamlit App:**  
-
-
+https://resume-analyzer-6sutqfyfmxptrtgzjj7zkx.streamlit.app/
 
 ## Application Preview
+<img width="956" height="852" alt="image" src="https://github.com/user-attachments/assets/5f399edd-b796-45df-8ecb-37587fdf56bd" />
 
+<img width="858" height="650" alt="image" src="https://github.com/user-attachments/assets/e2725089-45da-4fbe-920a-bac765b90274" />
 
 
 ## Features

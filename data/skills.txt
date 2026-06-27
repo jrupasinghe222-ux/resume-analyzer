@@ -1,0 +1,40 @@
+python
+java
+c++
+sql
+postgresql
+mysql
+mongodb
+docker
+kubernetes
+tensorflow
+pytorch
+scikit-learn
+fastapi
+flask
+django
+streamlit
+aws
+azure
+gcp
+linux
+git
+github
+pandas
+numpy
+matplotlib
+seaborn
+power bi
+tableau
+machine learning
+deep learning
+nlp
+computer vision
+langchain
+openai
+chromadb
+redis
+rabbitmq
+spark
+hadoop
+airflow
